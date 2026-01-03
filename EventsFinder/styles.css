@@ -1,0 +1,111 @@
+/*
+Author: Ati Ati
+Project: Event Finder App
+Description:
+This CSS styles the Event Finder page.
+It styles the header, search box, and event cards.
+*/
+
+/* Page basics */
+body {
+  font-family: monospace;        /* simple font */
+  background-color: #f5f5dc;     /* beige background */
+  margin: 0;                     /* remove default space */
+  padding: 0;                    /* remove default space */
+}
+
+/* Centers everything on the page */
+.container {
+  display: flex;                 /* use flex layout */
+  flex-direction: column;        /* stack items top to bottom */
+  align-items: center;           /* center items */
+}
+
+/* Top header area */
+header {
+  background-color: #006633;     /* dark green */
+  color: white;                  /* white text */
+  text-align: center;            /* center text */
+  padding: 20px;                 /* space inside header */
+  width: 100%;                   /* full width */
+}
+
+/* Small text under the title */
+.subtitle {
+  font-size: 14px;               /* smaller text */
+  color: #ffcb77;                /* yellow/orange */
+  margin-top: 4px;               /* small space above */
+}
+
+/* Space above the search box area */
+.search-area {
+  margin-top: 15px;
+}
+
+/* Search input box */
+#searchInput {
+  padding: 8px;                  /* space inside input */
+  width: 60%;                    /* input width */
+  border-radius: 5px;            /* rounded corners */
+  border: 1px solid #ccc;        /* light border */
+}
+
+/* Search button */
+#searchBtn {
+  padding: 8px 16px;             /* space inside button */
+  background-color: #ffcb77;     /* yellow/orange */
+  border: none;                  /* remove border */
+  border-radius: 5px;            /* rounded corners */
+  cursor: pointer;               /* hand cursor on hover */
+}
+
+/* Button hover effect */
+#searchBtn:hover {
+  background-color: #ffb347;     /* darker yellow/orange */
+}
+
+/* Where the results show */
+#results {
+  display: flex;                 /* make cards flexible */
+  flex-wrap: wrap;               /* move to next line if needed */
+  justify-content: center;       /* center the cards */
+  padding: 20px;                 /* space around results */
+}
+
+/* Each event card */
+.event-card {
+  background-color: white;       /* white card background */
+  border-radius: 10px;           /* rounded corners */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* small shadow */
+  margin: 10px;                  /* space between cards */
+  padding: 15px;                 /* space inside card */
+  width: 280px;                  /* card width */
+  text-align: center;            /* center text */
+  transition: transform 0.2s ease; /* smooth hover animation */
+}
+
+/* Make card pop a little on hover */
+.event-card:hover {
+  transform: scale(1.03);
+}
+
+/* Event title color */
+.event-card h3 {
+  color: #006633;                /* green title */
+}
+
+/* Link button inside card */
+.event-card a {
+  display: inline-block;         /* makes it act like a button */
+  margin-top: 10px;              /* space above link */
+  color: white;                  /* white text */
+  background-color: #006633;     /* green button */
+  padding: 6px 12px;             /* space inside button */
+  text-decoration: none;         /* remove underline */
+  border-radius: 5px;            /* rounded corners */
+}
+
+/* Link hover effect */
+.event-card a:hover {
+  background-color: #004d26;     /* darker green */
+}

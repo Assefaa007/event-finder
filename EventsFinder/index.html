@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Finder App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!---------------------------------------------
+      Author: Ati Ati
+      Project: Event Finder App
+      Description:
+      Lets the user search for live events (concerts,
+      sports, comedy, etc.) using the Ticketmaster API.
+  ---------------------------------------------->
+
+  <div class="container">
+
+    <!-- ===== HEADER SECTION ===== -->
+    <header>
+      <h1>🎟️ Event Finder</h1>
+      <p class="subtitle">Find concerts, sports, and live shows near you!</p>
+
+      <div class="search-area">
+        <input type="text" id="searchInput" placeholder="Search for concerts, sports, or shows...">
+        <button id="searchBtn">Search</button>
+      </div>
+    </header>
+
+    <!-- ===== RESULTS SECTION ===== -->
+    <main id="results">
+      <p>Type a keyword above to find events 🎤⚽🎬</p>
+    </main>
+	<button id="loadMoreBtn" style="display:none; margin: 20px; padding:10px 18px;">
+	  Load More
+	</button>
+
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
